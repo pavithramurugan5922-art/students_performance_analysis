@@ -19,9 +19,9 @@ This project focuses on analyzing student performance using Power BI. It provide
 - Gender-wise Student Analysis
 - Interactive Filters and Slicers
 
-#Dashboard Preview
+## Dashboard Preview
 
-[Student Performance Dashboard] (students_performance_analysis.png)
+![Student Performance Dashboard](students_performance_analysis.png)
 
 #Project File
 
