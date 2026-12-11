@@ -21,7 +21,7 @@ This project focuses on analyzing student performance using Power BI. It provide
 
 #Dashboard Preview
 
-"Student Performance Dashboard" (students_performance_analysis.png)
+[Student Performance Dashboard] (students_performance_analysis.png)
 
 #Project File
 
